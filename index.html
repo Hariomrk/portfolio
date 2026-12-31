@@ -70,6 +70,62 @@
       </div>
     </div>
 
+    <!-- MathWorks Certificate PDF Modals -->
+    <div class="certificate-modal" id="mw-motor-path-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-motor-control-learning-path.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-bse-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-battery-state-estimation.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-bpm-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-battery-pack-modeling.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-sbo-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-simscape-battery-onramp.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-pmsm-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-control-techniques-pmsm.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-imc-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-intro-motor-control.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-pe-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-power-electronics-onramp.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-circuit-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-circuit-simulation-onramp.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+    <div class="certificate-modal" id="mw-simscape-modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <embed src="assets/certs/mathworks-simscape-onramp.pdf" type="application/pdf" class="cv-embed" />
+      </div>
+    </div>
+
     <section class="section__container about__container" id="about">
       <div class="about__image">
         <img src="assets/bg.png" alt="bg" class="about__bg-1" />
@@ -231,67 +287,84 @@
       </p>
       <div class="certificates__grid">
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800" alt="Motor Control Algorithms Learning Path" />
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800" alt="Motor Control Algorithms Learning Path" class="certificate-thumbnail" onclick="openCertificateModal('mw-motor-path-modal')" />
           <div class="certificate__overlay">
             <h4>Motor Control Algorithms with Simulink &amp; Simscape</h4>
             <p>MathWorks Training Services · Learning Path (~5 hrs)</p>
             <small>Completed 17 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-motor-path-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800" alt="Battery State Estimation" />
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800" alt="Battery State Estimation" class="certificate-thumbnail" onclick="openCertificateModal('mw-bse-modal')" />
           <div class="certificate__overlay">
             <h4>Battery State Estimation</h4>
             <p>MathWorks Training Services · 2 hrs</p>
             <small>Completed 16 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-bse-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800" alt="Battery Pack Modeling" />
+          <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800" alt="Battery Pack Modeling" class="certificate-thumbnail" onclick="openCertificateModal('mw-bpm-modal')" />
           <div class="certificate__overlay">
             <h4>Battery Pack Modeling</h4>
             <p>MathWorks Training Services · 1 hr 20 min</p>
             <small>Completed 16 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-bpm-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" alt="Simscape Battery Onramp" />
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" alt="Simscape Battery Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-sbo-modal')" />
           <div class="certificate__overlay">
             <h4>Simscape Battery Onramp</h4>
             <p>MathWorks Training Services · 1 hr 30 min</p>
             <small>Completed 16 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-sbo-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=800" alt="Control Techniques for PMSM" />
+          <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=800" alt="Control Techniques for PMSM" class="certificate-thumbnail" onclick="openCertificateModal('mw-pmsm-modal')" />
           <div class="certificate__overlay">
             <h4>Control Techniques for PMSM</h4>
             <p>MathWorks Training Services · 1 hr 15 min</p>
             <small>Completed 17 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-pmsm-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800" alt="Introduction to Motor Control" />
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800" alt="Introduction to Motor Control" class="certificate-thumbnail" onclick="openCertificateModal('mw-imc-modal')" />
           <div class="certificate__overlay">
             <h4>Introduction to Motor Control</h4>
             <p>MathWorks Training Services · 1 hr 25 min</p>
             <small>Completed 16 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-imc-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Power Electronics Simulation Onramp" />
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Power Electronics Simulation Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-pe-modal')" />
           <div class="certificate__overlay">
             <h4>Power Electronics Simulation Onramp</h4>
             <p>MathWorks Training Services · 1 hr 20 min</p>
             <small>Completed 15 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-pe-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=800" alt="Simscape Onramp" />
+          <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=800" alt="Circuit Simulation Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-circuit-modal')" />
+          <div class="certificate__overlay">
+            <h4>Circuit Simulation Onramp</h4>
+            <p>MathWorks Training Services · 2 hrs 25 min</p>
+            <small>Completed 10 November 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-circuit-modal')">View Certificate</button>
+          </div>
+        </div>
+        <div class="certificate__card">
+          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=800" alt="Simscape Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-simscape-modal')" />
           <div class="certificate__overlay">
             <h4>Simscape Onramp</h4>
             <p>MathWorks Training Services · 2 hrs 15 min</p>
             <small>Completed 4 August 2026</small>
+            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-simscape-modal')">View Certificate</button>
           </div>
         </div>
         <div class="certificate__card">
