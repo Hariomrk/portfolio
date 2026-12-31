@@ -8,12 +8,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <title>Web Design Mastery | Hariom</title>
+    <title>Hariom Tripathi | ENTC · Embedded Systems &amp; Hardware</title>
   </head>
   <body>
     <nav>
       <div class="nav__bar">
-        <a href="#"><span class="logo nav__logo">H</span> Hariom </a>
+        <a href="#"><span class="logo nav__logo">H</span> Hariom</a>
         <div class="nav__menu__btn" id="menu-btn">
           <i class="ri-menu-3-line"></i>
         </div>
@@ -21,28 +21,31 @@
       <ul class="nav__links" id="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#service">Services</a></li>
+        <li><a href="#service">Skills</a></li>
         <li><a href="#portfolio">Projects</a></li>
         <li><a href="#certificates">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+
     <header class="section__container header__container" id="home">
       <div class="header__image">
-        <img src="assets/header.jpg" alt="header" />
+        <img src="assets/header.jpg" alt="Hariom Tripathi" />
       </div>
       <div class="header__content">
         <div>
-          <h1>Hariom<br />User Interface<br />Designer</h1>
+          <h1>Hariom Tripathi<br />Embedded Systems<br />Hardware &amp; Software</h1>
         </div>
         <p class="section__description">
-          I'm a dedicated web developer with a creative flair and a penchant for
-          turning lines of code into captivating online experiences. My journey
-          in the digital realm began five month ago, and I've since honed my skills
-          in front-end and back-end development.
+          Electronics &amp; Telecommunication Engineering (ENTC) undergraduate at
+          MIT Academy of Engineering, Pune (CGPA 8.0/10) building across
+          <strong>firmware &amp; hardware</strong>: STM32 &amp; ESP32 embedded
+          systems, CAN 2.0B / UDS (ISO 14229) EV diagnostics, analog &amp;
+          2-layer PCB design, and Edge AI / Computer Vision — backed by an EV
+          end-of-line (EOL) diagnostics internship at <strong>Bajaj Auto</strong>.
         </p>
         <div class="header__btn">
-          <button class="btn">Hire Me Now</button>
+          <a href="#portfolio" class="btn">Explore Projects</a>
         </div>
       </div>
     </header>
@@ -133,15 +136,20 @@
         <img src="assets/about.jpg" alt="about" class="about__img" />
       </div>
       <div class="about__content">
-        <h2 class="section__header">Bit About Me</h2>
+        <h2 class="section__header">About Me</h2>
         <p class="section__description">
-          A passionate web developer with a creative flair and a knack for
-          turning visions into reality. My journey in web development began with
-          a fascination for coding and design, and it has evolved into a career
-          where I blend aesthetics with functionality. With a focus on user
-          experience and a commitment to staying updated with the latest
-          industry trends, I'm dedicated to creating web solutions that not only
-          meet but exceed expectations.
+          I'm a B.Tech <strong>ENTC student</strong> at <strong>MIT Academy of Engineering, Pune</strong>
+          (Dec 2024 – June 2028, CGPA <strong>8.0/10</strong>) who enjoys bridging
+          <strong>software and hardware</strong> — from soldering analog op-amp circuits
+          and 2-layer PCBs to writing bare-metal STM32/ESP32 firmware and Python
+          automotive diagnostic tools.
+        </p>
+        <p class="section__description" style="margin-top: 0.75rem;">
+          <strong>Intern @ Bajaj Auto</strong> (May – Aug 2026): EV end-of-line (EOL)
+          CAN bus diagnostics, DTC validation, and <code>.dbc</code> mapping in Kvaser
+          Database Editor.<br />
+          <strong>Technical Head @ Spark Club (IoT &amp; Embedded), MIT AOE</strong>:
+          Led a 30-member student engineering team mentoring hands-on embedded &amp; IoT builds.
         </p>
         <div class="about__btn">
           <button class="btn" onclick="openCertificateModal('cv-modal')">View CV</button>
@@ -151,131 +159,130 @@
     </section>
 
     <section class="section__container service__container" id="service">
-      <h2 class="section__header">My Best Services</h2>
+      <h2 class="section__header">Technical Skills</h2>
       <div class="service__grid">
         <div class="service__card">
-          <span><i class="ri-window-fill"></i></span>
-          <h4>Website Design</h4>
+          <span><i class="ri-cpu-line"></i></span>
+          <h4>Embedded Firmware</h4>
           <p>
-            We craft user-friendly interfaces that engage visitors and help you
-            achieve your online goals with minimum efforts.
+            STM32 (STM32L452RE, bxCAN, ADC/DMA, SWD), ESP32 (TWAI/SLCAN),
+            Embedded C/C++, Raspberry Pi, and hands-on FPGA development boards.
           </p>
         </div>
         <div class="service__card">
-          <span><i class="ri-store-line"></i></span>
-          <h4>E-commerce Solutions</h4>
+          <span><i class="ri-car-line"></i></span>
+          <h4>CAN &amp; UDS Diagnostics</h4>
           <p>
-            We build secure, scalable, and user-centric online stores that
-            enhance the shopping experience and drive conversions.
+            CAN 2.0B (500 kbps), UDS (ISO 14229), ISO-TP (ISO 15765-2), SAE J2012
+            DTCs, CAN DBC, Mini-HIL testing, TS Master, Kvaser, BUSMASTER &amp; EOL validation.
           </p>
         </div>
         <div class="service__card">
-          <span><i class="ri-smartphone-line"></i></span>
-          <h4>Mobile Development</h4>
+          <span><i class="ri-circuit-board-line"></i></span>
+          <h4>Analog &amp; PCB Design</h4>
           <p>
-            From iOS to Android, we create apps that deliver seamless
-            performance and keep users coming back for more.
+            Op-amp feedback loops (LM358), TL431 shunt reference, IRFZ44N MOSFET
+            linear current regulation, 2-layer PCB layout in KiCad, EasyEDA &amp; Altium.
           </p>
         </div>
         <div class="service__card">
-          <span><i class="ri-share-fill"></i></span>
-          <h4>Content Marketing</h4>
+          <span><i class="ri-battery-2-charge-line"></i></span>
+          <h4>EV Powertrain &amp; BMS</h4>
           <p>
-            Our services include creating blog posts, videos, and social media
-            content that drives traffic and engagement.
+            Lithium-ion (LFP) battery pack assembly, busbars, contactors, PDR
+            circuits, NTC sensing, BMS–MCU CAN integration, and wiring harnesses.
           </p>
         </div>
         <div class="service__card">
-          <span><i class="ri-seo-line"></i></span>
-          <h4>SEO</h4>
+          <span><i class="ri-line-chart-line"></i></span>
+          <h4>MATLAB &amp; Simscape</h4>
           <p>
-            Our SEO strategies are tailored to your specific goals, helping you
-            reach your target audience and grow your online presence.
+            Simulink &amp; Simscape modeling for circuits, power electronics, PMSM
+            motor control, battery packs, SOC estimation, and drive-cycle analysis.
           </p>
         </div>
         <div class="service__card">
-          <span><i class="ri-share-circle-line"></i></span>
-          <h4>Digital Marketing</h4>
+          <span><i class="ri-code-box-line"></i></span>
+          <h4>Python, Vision &amp; Edge AI</h4>
           <p>
-            From pay-per-click (PPC) advertising to social media marketing, we
-            ensure your brand stands out in the crowded digital landscape.
+            Python (python-can, cantools, udsoncan), C++, OpenCV, YOLOv8/v11,
+            BYTETracker, MobileNet SSD, Edge AI/ML (INT8), NumPy, Pandas, Docker &amp; Git.
           </p>
         </div>
       </div>
     </section>
 
     <section class="section__container portfolio__container" id="portfolio">
-      <h2 class="section__header">My Projects</h2>
+      <h2 class="section__header">Featured Projects</h2>
       <p class="section__description">
-        Explore a showcase of my diverse projects, demonstrating my skills in
-        web development, design, and data science. Each project reflects my passion
-        for creating impactful and innovative digital experiences.
+        Hands-on hardware, embedded firmware, EV diagnostics, PCB design, and
+        Edge AI projects built from schematic to working prototype.
       </p>
       <div class="portfolio__grid">
         <div class="portfolio__card">
           <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Edge-AI Diesel Engine Fault Guardian" />
           <div class="portfolio__overlay">
             <h4>Edge-AI Diesel Fault Guardian</h4>
-            <p>INT8 Edge-AI, STM32 C99, SAE J1939 &amp; UDS</p>
-            <a href="https://github.com/Hariomrk/edge-ai-diesel-fault-guardian" target="_blank" rel="noopener noreferrer" class="btn">View Project</a>
+            <p>INT8 Edge-AI (4.79 KB), 1024-pt FFT, STM32 C99, SAE J1939 &amp; UDS</p>
+            <a href="https://github.com/Hariomrk/edge-ai-diesel-fault-guardian" target="_blank" rel="noopener noreferrer" class="btn">View on GitHub</a>
+          </div>
+        </div>
+        <div class="portfolio__card">
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800" alt="EV Dual-ECU Mini-HIL & UDS Diagnostic System" />
+          <div class="portfolio__overlay">
+            <h4>EV Dual-ECU Mini-HIL &amp; UDS</h4>
+            <p>STM32L452RE BMS, RPi Tester, Simulink Thermal Model, ISO 14229 (P0A80/P0A1F)</p>
+            <a href="https://github.com/Hariomrk" target="_blank" rel="noopener noreferrer" class="btn">View GitHub</a>
+          </div>
+        </div>
+        <div class="portfolio__card">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800" alt="STM32 CAN ECU & Python EOL Tester" />
+          <div class="portfolio__overlay">
+            <h4>STM32 CAN ECU &amp; EOL Tester</h4>
+            <p>STM32L452RE bxCAN, ESP32 TWAI-SLCAN, Custom DBC, Flash DTC, UDS over ISO-TP</p>
+            <a href="https://github.com/Hariomrk" target="_blank" rel="noopener noreferrer" class="btn">In Development</a>
+          </div>
+        </div>
+        <div class="portfolio__card">
+          <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=800" alt="VoltSink-CC Pure-Analog DC Electronic Load" />
+          <div class="portfolio__overlay">
+            <h4>DC Electronic Load (VoltSink-CC)</h4>
+            <p>0–2.5 A / 2–24 V Pure-Analog · LM358, TL431, IRFZ44N · 2-Layer PCB (KiCad/EasyEDA)</p>
+            <a href="https://github.com/Hariomrk" target="_blank" rel="noopener noreferrer" class="btn">View GitHub</a>
           </div>
         </div>
         <div class="portfolio__card">
           <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800" alt="AI Vehicle Tailgating Detection System" />
           <div class="portfolio__overlay">
             <h4>Vehicle Tailgating Detection</h4>
-            <p>YOLOv8/v11, BYTETracker, OpenCV, Python</p>
-            <a href="https://github.com/Hariomrk/object_detection_automotive" target="_blank" rel="noopener noreferrer" class="btn">View Project</a>
+            <p>YOLOv8/v11, BYTETracker, ESP32 Alerts · 10k+ Frames, 90% Accuracy</p>
+            <a href="https://github.com/Hariomrk/object_detection_automotive" target="_blank" rel="noopener noreferrer" class="btn">View on GitHub</a>
           </div>
         </div>
         <div class="portfolio__card">
-          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800" alt="Team Collaboration" />
+          <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800" alt="CAN EV Powertrain & 3W LFP BMS Integration" />
           <div class="portfolio__overlay">
-            <h4>Team Collaboration App</h4>
-            <p>Vue.js, Firebase, Tailwind</p>
-            <a href="#" class="btn">View Project</a>
-          </div>
-        </div>
-        <div class="portfolio__card">
-          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800" alt="AI Chatbot" />
-          <div class="portfolio__overlay">
-            <h4>AI Chatbot</h4>
-            <p>Python, TensorFlow, NLP</p>
-            <a href="#" class="btn">View Project</a>
-          </div>
-        </div>
-        <div class="portfolio__card">
-          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800" alt="Machine Learning" />
-          <div class="portfolio__overlay">
-            <h4>ML Prediction Model</h4>
-            <p>Python, Scikit-learn, Pandas</p>
-            <a href="#" class="btn">View Project</a>
-          </div>
-        </div>
-        <div class="portfolio__card">
-          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Mobile App" />
-          <div class="portfolio__overlay">
-            <h4>Mobile Fitness App</h4>
-            <p>React Native, Redux, API</p>
-            <a href="#" class="btn">View Project</a>
+            <h4>EV Powertrain CAN &amp; 3W LFP BMS</h4>
+            <p>BMS–MCU CAN 2.0B, TS Master, Copper Busbars, Contactors &amp; PDR Circuits</p>
+            <a href="https://github.com/Hariomrk" target="_blank" rel="noopener noreferrer" class="btn">View GitHub</a>
           </div>
         </div>
       </div>
       <div class="portfolio__banner">
         <div class="portfolio__banner__card">
-          <span><i class="ri-macbook-line"></i></span>
-          <h4>15 Projects</h4>
-          <p>Delivered</p>
+          <span><i class="ri-graduation-cap-line"></i></span>
+          <h4>8.0 / 10</h4>
+          <p>B.Tech ENTC CGPA</p>
         </div>
         <div class="portfolio__banner__card">
-          <span><i class="ri-code-s-slash-line"></i></span>
-          <h4>10+ Technologies</h4>
-          <p>Mastered</p>
+          <span><i class="ri-award-line"></i></span>
+          <h4>9+ MathWorks</h4>
+          <p>Simulink &amp; EV Certs</p>
         </div>
         <div class="portfolio__banner__card">
-          <span><i class="ri-heart-fill"></i></span>
-          <h4>200+ Lovely</h4>
-          <p>Feedbacks</p>
+          <span><i class="ri-team-line"></i></span>
+          <h4>30-Member Team</h4>
+          <p>Spark Club Tech Head</p>
         </div>
       </div>
     </section>
@@ -283,7 +290,8 @@
     <section class="section__container certificates__container" id="certificates">
       <h2 class="section__header">My Certificates</h2>
       <p class="section__description">
-        Here are some of my professional certifications and achievements that showcase my expertise in web development, data science, and design.
+        Verified training and certifications in circuit simulation, power
+        electronics, motor control, EV battery modeling, Python, and AI/ML.
       </p>
       <div class="certificates__grid">
         <div class="certificate__card">
@@ -368,20 +376,12 @@
           </div>
         </div>
         <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Data Science" class="certificate-thumbnail" onclick="openCertificateModal('cisco-modal')"/>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="PCAP Python Essentials" class="certificate-thumbnail" onclick="openCertificateModal('cisco-modal')"/>
           <div class="certificate__overlay">
-            <h4>Python Essentials</h4>
+            <h4>PCAP: Programming Essentials in Python</h4>
             <p>MIT Academy of Engineering - Cisco Networking Academy</p>
             <small>Completed April 2025</small>
             <button class="btn view-certificate-btn" onclick="openCertificateModal('cisco-modal')">View Certificate</button>
-          </div>
-        </div>
-        <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800" alt="Web Development" />
-          <div class="certificate__overlay">
-            <h4>Full Stack Development</h4>
-            <p>MERN Stack, REST APIs</p>
-            <small>Completed 2024</small>
           </div>
         </div>
         <div class="certificate__card">
@@ -393,30 +393,41 @@
             <button class="btn view-certificate-btn" onclick="openCertificateModal('isro-modal')">View Certificate</button>
           </div>
         </div>
+        <div class="certificate__card">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800" alt="Postman API Fundamentals Student Expert" />
+          <div class="certificate__overlay">
+            <h4>Postman API Fundamentals Student Expert</h4>
+            <p>API Integration &amp; Testing · + Conversational Data Analysis with LLMs</p>
+            <small>Verified Credential</small>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section__container contact__container" id="contact">
       <div class="logo">H</div>
-      <h2 class="section__header">Let's Talk With Me!</h2>
+      <h2 class="section__header">Let's Connect!</h2>
       <p class="section__description">
-        An open invitation to connect, and exploring collaborative opportunities
-        on my personal portfolio website.
+        Pune, Maharashtra · Open to Embedded Systems, EV/BMS, Automotive
+        Diagnostics, and Hardware Design opportunities &amp; collaborations.
       </p>
       <div class="contact__socials">
-        <a href="http://x.com/PixelPrecisionn" target="_blank" title="Follow me on X (Twitter)">
-          <i class="ri-twitter-fill"></i>
+        <a href="mailto:hariomtripathi523@gmail.com" title="Email Hariom">
+          <i class="ri-mail-fill"></i>
         </a>
-        <a href="https://www.linkedin.com/in/hariom-tripathi-2b56a3309" target="_blank" title="Connect on LinkedIn">
+        <a href="https://www.linkedin.com/in/hariom-tripathi-2b56a3309" target="_blank" rel="noopener noreferrer" title="Connect on LinkedIn">
           <i class="ri-linkedin-fill"></i>
         </a>
-        <a href="https://github.com/Hariomrk" target="_blank" title="Check my GitHub">
+        <a href="https://github.com/Hariomrk" target="_blank" rel="noopener noreferrer" title="Check my GitHub">
           <i class="ri-github-fill"></i>
+        </a>
+        <a href="http://x.com/PixelPrecisionn" target="_blank" rel="noopener noreferrer" title="Follow me on X (Twitter)">
+          <i class="ri-twitter-fill"></i>
         </a>
       </div>
     </section>
     <footer class="footer">
-      Copyright © 2025 Web Design Mastery. All rights reserved.
+      Copyright © 2026 Hariom Tripathi · ENTC | Embedded Systems &amp; Hardware
     </footer>
 
     <script src="https://unpkg.com/scrollreveal"></script>
