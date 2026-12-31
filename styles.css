@@ -763,6 +763,111 @@ nav {
   transform: translateY(-50%);
 }
 
+/* Clean Certificate List */
+.certificates__list {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.cert__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-image: var(--gradient-2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.85rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cert__row:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.cert__row--static {
+  cursor: default;
+}
+
+.cert__left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.cert__icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  color: var(--white);
+}
+
+.cert__info {
+  text-align: left;
+  min-width: 0;
+}
+
+.cert__info h4 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.2rem;
+}
+
+.cert__info p {
+  font-size: 0.85rem;
+  color: var(--extra-light);
+  opacity: 0.85;
+}
+
+.cert__action {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.cert__badge {
+  flex-shrink: 0;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.78rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--extra-light);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .cert__row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cert__action,
+  .cert__badge {
+    align-self: flex-end;
+  }
+}
+
 @media (max-width: 768px) {
   .cv-embed {
     height: 75vh;

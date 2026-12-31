@@ -290,116 +290,139 @@
     <section class="section__container certificates__container" id="certificates">
       <h2 class="section__header">My Certificates</h2>
       <p class="section__description">
-        Verified training and certifications in circuit simulation, power
-        electronics, motor control, EV battery modeling, Python, and AI/ML.
+        Click any certificate below to open and view the verified document.
       </p>
-      <div class="certificates__grid">
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-motor-control-learning-path.png" alt="Motor Control Algorithms Learning Path" class="certificate-thumbnail" onclick="openCertificateModal('mw-motor-path-modal')" />
-          <div class="certificate__overlay">
-            <h4>Motor Control Algorithms with Simulink &amp; Simscape</h4>
-            <p>MathWorks Training Services · Learning Path (~5 hrs)</p>
-            <small>Completed 17 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-motor-path-modal')">View Certificate</button>
+      <div class="certificates__list">
+        <div class="cert__row" onclick="openCertificateModal('mw-motor-path-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-award-line"></i></span>
+            <div class="cert__info">
+              <h4>Motor Control Algorithms with Simulink &amp; Simscape</h4>
+              <p>MathWorks Training Services · Learning Path (~5 hrs) · 17 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-battery-state-estimation.png" alt="Battery State Estimation" class="certificate-thumbnail" onclick="openCertificateModal('mw-bse-modal')" />
-          <div class="certificate__overlay">
-            <h4>Battery State Estimation</h4>
-            <p>MathWorks Training Services · 2 hrs</p>
-            <small>Completed 16 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-bse-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-pmsm-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-settings-4-line"></i></span>
+            <div class="cert__info">
+              <h4>Control Techniques for PMSM</h4>
+              <p>MathWorks Training Services · 1 hr 15 min · 17 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-battery-pack-modeling.png" alt="Battery Pack Modeling" class="certificate-thumbnail" onclick="openCertificateModal('mw-bpm-modal')" />
-          <div class="certificate__overlay">
-            <h4>Battery Pack Modeling</h4>
-            <p>MathWorks Training Services · 1 hr 20 min</p>
-            <small>Completed 16 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-bpm-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-bse-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-battery-2-charge-line"></i></span>
+            <div class="cert__info">
+              <h4>Battery State Estimation</h4>
+              <p>MathWorks Training Services · 2 hrs · 16 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-simscape-battery-onramp.png" alt="Simscape Battery Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-sbo-modal')" />
-          <div class="certificate__overlay">
-            <h4>Simscape Battery Onramp</h4>
-            <p>MathWorks Training Services · 1 hr 30 min</p>
-            <small>Completed 16 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-sbo-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-bpm-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-battery-charge-line"></i></span>
+            <div class="cert__info">
+              <h4>Battery Pack Modeling</h4>
+              <p>MathWorks Training Services · 1 hr 20 min · 16 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-control-techniques-pmsm.png" alt="Control Techniques for PMSM" class="certificate-thumbnail" onclick="openCertificateModal('mw-pmsm-modal')" />
-          <div class="certificate__overlay">
-            <h4>Control Techniques for PMSM</h4>
-            <p>MathWorks Training Services · 1 hr 15 min</p>
-            <small>Completed 17 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-pmsm-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-sbo-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-battery-line"></i></span>
+            <div class="cert__info">
+              <h4>Simscape Battery Onramp</h4>
+              <p>MathWorks Training Services · 1 hr 30 min · 16 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-intro-motor-control.png" alt="Introduction to Motor Control" class="certificate-thumbnail" onclick="openCertificateModal('mw-imc-modal')" />
-          <div class="certificate__overlay">
-            <h4>Introduction to Motor Control</h4>
-            <p>MathWorks Training Services · 1 hr 25 min</p>
-            <small>Completed 16 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-imc-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-imc-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-speed-up-line"></i></span>
+            <div class="cert__info">
+              <h4>Introduction to Motor Control</h4>
+              <p>MathWorks Training Services · 1 hr 25 min · 16 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-power-electronics-onramp.png" alt="Power Electronics Simulation Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-pe-modal')" />
-          <div class="certificate__overlay">
-            <h4>Power Electronics Simulation Onramp</h4>
-            <p>MathWorks Training Services · 1 hr 20 min</p>
-            <small>Completed 15 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-pe-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-pe-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-flashlight-line"></i></span>
+            <div class="cert__info">
+              <h4>Power Electronics Simulation Onramp</h4>
+              <p>MathWorks Training Services · 1 hr 20 min · 15 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-circuit-simulation-onramp.png" alt="Circuit Simulation Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-circuit-modal')" />
-          <div class="certificate__overlay">
-            <h4>Circuit Simulation Onramp</h4>
-            <p>MathWorks Training Services · 2 hrs 25 min</p>
-            <small>Completed 10 November 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-circuit-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-circuit-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-cpu-line"></i></span>
+            <div class="cert__info">
+              <h4>Circuit Simulation Onramp</h4>
+              <p>MathWorks Training Services · 2 hrs 25 min · 10 Nov 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/certs/thumbs/mathworks-simscape-onramp.png" alt="Simscape Onramp" class="certificate-thumbnail" onclick="openCertificateModal('mw-simscape-modal')" />
-          <div class="certificate__overlay">
-            <h4>Simscape Onramp</h4>
-            <p>MathWorks Training Services · 2 hrs 15 min</p>
-            <small>Completed 4 August 2026</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('mw-simscape-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('mw-simscape-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-line-chart-line"></i></span>
+            <div class="cert__info">
+              <h4>Simscape Onramp</h4>
+              <p>MathWorks Training Services · 2 hrs 15 min · 4 Aug 2026</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/cisco-certificate.png" alt="PCAP Python Essentials" class="certificate-thumbnail" onclick="openCertificateModal('cisco-modal')"/>
-          <div class="certificate__overlay">
-            <h4>PCAP: Programming Essentials in Python</h4>
-            <p>MIT Academy of Engineering - Cisco Networking Academy</p>
-            <small>Completed April 2025</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('cisco-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('cisco-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-code-s-slash-line"></i></span>
+            <div class="cert__info">
+              <h4>PCAP: Programming Essentials in Python</h4>
+              <p>MIT AOE · Cisco Networking Academy · April 2025</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="assets/isro-certificate.png" alt="ISRO Certificate" class="certificate-thumbnail" onclick="openCertificateModal('isro-modal')"/>
-          <div class="certificate__overlay">
-            <h4>AI/ML for Geodata Analysis</h4>
-            <p>ISRO Certification - Indian Institute of Remote Sensing</p>
-            <small>Completed August 2024</small>
-            <button class="btn view-certificate-btn" onclick="openCertificateModal('isro-modal')">View Certificate</button>
+
+        <div class="cert__row" onclick="openCertificateModal('isro-modal')">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-planet-line"></i></span>
+            <div class="cert__info">
+              <h4>AI/ML for Geodata Analysis</h4>
+              <p>ISRO · Indian Institute of Remote Sensing · August 2024</p>
+            </div>
           </div>
+          <button type="button" class="btn cert__action">View <i class="ri-external-link-line"></i></button>
         </div>
-        <div class="certificate__card">
-          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800" alt="Postman API Fundamentals Student Expert" />
-          <div class="certificate__overlay">
-            <h4>Postman API Fundamentals Student Expert</h4>
-            <p>API Integration &amp; Testing · + Conversational Data Analysis with LLMs</p>
-            <small>Verified Credential</small>
+
+        <div class="cert__row cert__row--static">
+          <div class="cert__left">
+            <span class="cert__icon"><i class="ri-cloud-line"></i></span>
+            <div class="cert__info">
+              <h4>Postman API Fundamentals Student Expert</h4>
+              <p>API Integration &amp; Testing · + Conversational Data Analysis with LLMs</p>
+            </div>
           </div>
+          <span class="cert__badge">Verified</span>
         </div>
       </div>
     </section>
